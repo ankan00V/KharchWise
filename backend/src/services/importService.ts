@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import fs from 'fs';
 import { parse } from 'csv-parse';
 import crypto from 'crypto';

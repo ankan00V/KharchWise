@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';

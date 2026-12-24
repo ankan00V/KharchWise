@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Request, Response, NextFunction } from 'express';
 import jwt from 'jsonwebtoken';
 

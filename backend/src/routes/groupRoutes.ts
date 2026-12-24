@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Router } from 'express';
 import { createGroup, listGroups, getGroup, addMember, removeMember } from '../controllers/groupController';
 import { requireAuth } from '../middlewares/requireAuth';

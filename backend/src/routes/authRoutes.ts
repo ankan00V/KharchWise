@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Router } from 'express';
 import { register, login, me } from '../controllers/authController';
 import { requireAuth } from '../middlewares/requireAuth';

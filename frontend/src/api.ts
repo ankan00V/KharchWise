@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const API_BASE = import.meta.env.VITE_API_URL || 'https://kharchwisebackend.up.railway.app';
 
 type RequestOptions = {

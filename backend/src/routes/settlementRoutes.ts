@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Router } from 'express';
 import { createSettlement, listSettlements } from '../controllers/settlementController';
 import { requireAuth } from '../middlewares/requireAuth';

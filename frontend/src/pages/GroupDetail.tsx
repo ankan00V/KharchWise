@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { useParams, Outlet, Link, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import useSWR from 'swr';

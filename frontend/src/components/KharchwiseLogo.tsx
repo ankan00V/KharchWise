@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 interface Props {
   size?: 'sm' | 'lg';
   showLabel?: boolean;

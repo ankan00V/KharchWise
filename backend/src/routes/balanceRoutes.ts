@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Router } from 'express';
 import { getGroupBalances, getMyBalanceSummary, getMyExpenseBreakdown } from '../controllers/balanceController';
 import { requireAuth } from '../middlewares/requireAuth';

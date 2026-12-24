@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 -- CreateTable
 CREATE TABLE "User" (
     "id" SERIAL NOT NULL,

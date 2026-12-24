@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { PrismaClient } from '@prisma/client';
 import bcrypt from 'bcrypt';
 
